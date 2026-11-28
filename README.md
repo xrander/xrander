@@ -1,52 +1,72 @@
-# Hi, I’m Olamide Adu! 👋
+<div align="center">
 
-Welcome to my GitHub! I’m a Data Scientist who loves turning messy data into meaningful insights and building cool tools that make an impact. From statistical modeling to geospatial analysis and machine learning, I’ve got the skills and enthusiasm to tackle data challenges head-on.
+# Olamide Adu
 
-## 🚀 What I Do
+### Freelance Data Scientist · Forest Science · Environmental Data
 
-  -  Crunch numbers, visualize trends, and build machine learning models.
-  -  Create interactive dashboards and apps that simplify complex datasets.
-  -  Scrape, clean, and wrangle data like a pro using R, SQL, and Python.
-  -  Explore sustainability-focused solutions, especially in forestry and environmental science.
+I build practical data tools and turn complex data into clear, useful insights — with a focus on sustainability, forestry, and the environment. I also lead academics at EU StudyAssist.
 
-## 🛠️ Some of My Favorite Projects (More interesting ones coming)
+[Website & blog](https://blog.olamideadu.com) · [LinkedIn](https://www.linkedin.com/in/olamide-adu) · [Email](mailto:olamideadu@gmail.com)
 
-  -  [Emission Tracker](https://olamide-adu.shinyapps.io/emission_tracker/): A web app built using the R Shiny for live tracking greenhouse gas emissions with ARIMA-powered forecasts.
-  -  [Spread App](https://xrand.shinyapps.io/SpreadApp/): A trading app built using R Shiny. The app is used for spread analysis to understand past market trend. It also incorporates statistical models to estimate risk premiums or other key spread-related metrics as well as compare modeled results to actual market data (by integrating spot market data) for better decision-making.
-  -  [A Basketball Scoreboard](https://github.com/xrander/basketball-scoreboard): A basketball scoreboard built with HTML, CSS, and JS. The game follows standard US Men 12 mins per quarter rule. The app includes buttons to play/pause the game, add points (1, 2, and 3), start a new game, commence or start thhe countdown
-  
-## 👨‍💻 A Bit About Me
+</div>
 
-I hold an MSc in Forest Science and love combining tech and environmental science to solve real-world problems. Whether it’s optimizing business operations or building tools to monitor environmental metrics, I’m always up for a challenge.
+---
 
-## 🎯 Skills Snapshot
+## What I work on
 
-  -  **Core Programming Languages**: R, Python, SQL, JavaScript
-  -  **Markup languages**: HTML, CSS, Markdown, YAML
-  -  **Geospatial Tools**: QGIS, ArcGIS
+- **Data science:** statistical modeling, machine learning, data wrangling, and visualization
+- **Apps and analytics:** interactive dashboards and tools with R, Shiny, and Python
+- **Environmental applications:** forestry, geospatial analysis, and sustainability research
 
-## 🌟 Let’s Connect!
+**Tools**
 
-  -  blog: [olamideadu.com](https://blog.olamide.com)
-  -  Email: [olamideadu@gmail.com](mailto:olamideadu@gmail.com)
-  -  GitHub: xrander --You are here already 😏
-  -  LinkedIn: [Olamide Adu](https://www.linkedin.com/in/olamide-adu)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
+![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=flat-square)
 
-Let’s create something amazing together! 😎
+Also: SQL · HTML/CSS · R Markdown · Quarto · LaTeX
 
+## Featured projects
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=xrander&label=Profile%20views&color=0e75b6&style=flat" alt="xrander" /> </p>
+- **[Emission Tracker](https://olamide-adu.shinyapps.io/emission_tracker/)** — Shiny app for tracking greenhouse gas emissions and exploring ARIMA-based forecasts.
+- **[Spread App](https://xrand.shinyapps.io/SpreadApp/)** — interactive analysis of historical market spreads, risk premiums, and model estimates.
+- **[Basketball Scoreboard](https://github.com/xrander/basketball-scoreboard)** — browser-based scoreboard with game controls and a countdown clock.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=xrander" alt="xrander" /></a> </p>
-  
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=xrander&show_icons=true&locale=en&layout=compact" alt="xrander" />
-</p>
+## Selected writing
 
-<p>
-  &nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=xrander&show_icons=true&locale=en" alt="xrander" />
-</p>
+I write about data science, visualization, and applying analytics to environmental questions on [my blog](https://blog.olamideadu.com).
 
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=xrander&" alt="xrander" />
-</p>
+- [Mapping the Urban Forest: Exploring Tree Data in Salinas, California](https://blog.olamideadu.com/posts/python-series/2025-06-14-salinas-gis/) — Python, GIS, and urban trees.
+- [Does Fertilization Intensities Have an Effect on Spruce Growth](https://blog.olamideadu.com/posts/2025-05-23-effect-of-fertilizer-frequency-on-volume/) — forestry data and regression.
+- [Heavy or Light: Can Visualization help to Identify Thinning Frequency and Intensity?](https://blog.olamideadu.com/posts/ggplot2-series/2025-04-09-thinning-experiment/) — visualizing forest growth.
+- [Crop Yield Prediction](https://blog.olamideadu.com/posts/2024-10-02-crop-yield/) — predicting agricultural yields with MARS.
+- [Statistical Analysis of Environmental Data](https://blog.olamideadu.com/talks/2026-04-11/) — a talk on the environmental data analysis workflow.
+
+Explore the [Python series](https://blog.olamideadu.com/python-series) and [ggplot2 series](https://blog.olamideadu.com/ggplot2-series) for more.
+
+## Experience
+
+- **Academic Lead**, EU StudyAssist · April 2024–present
+- **Consulting R Shiny App Developer**, Lakshyaa Infotech · October 2024–March 2025
+- **R Consultant**, Michigan Medicine · February–September 2024
+- **Graduate Assistant**, Swedish University of Agricultural Sciences · November 2022–January 2023
+- **Summer Research Analyst**, HP Tech Venture Group LLC · January–July 2022
+- **Teaching Assistant**, Federal College of Education, Pankshin · March 2020–February 2021
+
+## Education & recognition
+
+- **MSc Forest Sciences**, Swedish University of Agricultural Sciences · 2022–2023
+- **MSc Forest Sciences**, University of Copenhagen · 2021–2022
+- **B.Tech Agricultural Technology (Forestry and Wood Technology)**, Federal University of Technology, Akure · 2015–2019
+- Erasmus Mundus Joint Masters Degree Scholarship · 2021–2023
+- Dean’s List Award of Excellence · 2015–2019
+
+---
+
+<div align="center">
+
+[More about my work](https://blog.olamideadu.com) · [Get in touch](mailto:olamideadu@gmail.com)
+
+</div>
